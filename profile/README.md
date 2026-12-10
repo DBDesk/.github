@@ -27,8 +27,12 @@ binary — no Electron, no Python runtime in the bundle, nothing else in the pat
 ### Install
 
 Builds for macOS (Apple silicon and Intel), Windows and Linux are published on the
-[releases page](https://github.com/DBDesk/dbdesk-app/releases/latest). macOS builds are signed and notarised, and
-every release is built and attested in CI. The app updates itself from the same page.
+[releases page](https://github.com/DBDesk/dbdesk-app/releases/latest). Every release is built and attested in
+CI, and the app updates itself from that page with a signature it verifies.
+
+The macOS build is **ad-hoc signed, not notarised** — the Apple Developer identity is not in the repository's
+CI secrets — so macOS asks you to confirm once: right-click the app → **Open**, or clear the quarantine flag.
+Windows SmartScreen may ask the same. See [install notes](https://dbdesk.app/docs/getting-started.html).
 
 ### Open source
 
